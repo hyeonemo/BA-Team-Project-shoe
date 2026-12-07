@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-06",
+ "asof": "2026-12-07",
  "items": {
   "나이키 보메로": {
    "ok": true,
@@ -9,11 +9,11 @@
    "n_sellers": 6,
    "sellers": [
     {
-     "shop": "롯데백화점",
-     "price": 91870,
+     "shop": "롯데홈쇼핑",
+     "price": 93510,
      "ship_text": "무료배송",
      "ship": 0,
-     "total": 91870,
+     "total": 93510,
      "ship_known": true,
      "card": "롯데카드",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"cardLowest \", \"cardInfo \":{ \"cardNameText \": \"롯데카드 \", \"ca"
@@ -79,14 +79,44 @@
    "n_sellers": 9,
    "sellers": [
     {
+     "shop": "SSG.COM",
+     "price": 119200,
+     "ship_text": "무료배송",
+     "ship": 0,
+     "total": 119200,
+     "ship_known": true,
+     "card": "",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"lowest \", \"bridgePageLink \": \"https://www.enuri.com/move/"
+    },
+    {
+     "shop": "롯데ON",
+     "price": 122180,
+     "ship_text": "무료배송",
+     "ship": 0,
+     "total": 122180,
+     "ship_known": true,
+     "card": "",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
+    },
+    {
+     "shop": "롯데백화점",
+     "price": 122180,
+     "ship_text": "무료배송",
+     "ship": 0,
+     "total": 122180,
+     "ship_known": true,
+     "card": "",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
+    },
+    {
      "shop": "현대Hmall",
      "price": 125980,
      "ship_text": "무료배송",
      "ship": 0,
      "total": 125980,
      "ship_known": true,
-     "card": "현대카드",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"cardLowest \", \"cardInfo \":{ \"cardNameText \": \"현대카드 \", \"ca"
+     "card": "롯데카드",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"cardInfo \":{ \"cardNameText \": \"롯데카드 \", \"cardPrice \":125980}, \"brid"
     },
     {
      "shop": "현대Hmall",
@@ -96,30 +126,10 @@
      "total": 132610,
      "ship_known": true,
      "card": "",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"lowest \", \"bridgePageLink \": \"https://www.enuri.com/move/"
-    },
-    {
-     "shop": "SSG.COM",
-     "price": 141550,
-     "ship_text": "무료배송",
-     "ship": 0,
-     "total": 141550,
-     "ship_known": true,
-     "card": "",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "롯데ON",
-     "price": 149000,
-     "ship_text": "무료배송",
-     "ship": 0,
-     "total": 149000,
-     "ship_known": true,
-     "card": "",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
-    },
-    {
-     "shop": "롯데백화점",
+     "shop": "CJ온스타일",
      "price": 149000,
      "ship_text": "무료배송",
      "ship": 0,
@@ -130,16 +140,6 @@
     },
     {
      "shop": "롯데홈쇼핑",
-     "price": 149000,
-     "ship_text": "무료배송",
-     "ship": 0,
-     "total": 149000,
-     "ship_known": true,
-     "card": "",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
-    },
-    {
-     "shop": "CJ온스타일",
      "price": 149000,
      "ship_text": "무료배송",
      "ship": 0,
@@ -185,37 +185,17 @@
    "url": "https://price.enuri.com/catalog/141027613",
    "title": "나이키 에어리프트 HM5737-002 [공식판매처]",
    "page_cut": false,
-   "n_sellers": 5,
+   "n_sellers": 4,
    "sellers": [
     {
      "shop": "롯데홈쇼핑",
-     "price": 80510,
+     "price": 78820,
      "ship_text": "무료배송",
      "ship": 0,
-     "total": 80510,
+     "total": 78820,
      "ship_known": true,
-     "card": "삼성카드",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"cardLowest \", \"cardInfo \":{ \"cardNameText \": \"삼성카드 \", \"ca"
-    },
-    {
-     "shop": "롯데ON",
-     "price": 82680,
-     "ship_text": "무료배송",
-     "ship": 0,
-     "total": 82680,
-     "ship_known": true,
-     "card": "",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"lowest \", \"bridgePageLink \": \"https://www.enuri.com/move/"
-    },
-    {
-     "shop": "롯데백화점",
-     "price": 82680,
-     "ship_text": "무료배송",
-     "ship": 0,
-     "total": 82680,
-     "ship_known": true,
-     "card": "",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
+     "card": "롯데카드",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"cardLowest \", \"cardInfo \":{ \"cardNameText \": \"롯데카드 \", \"ca"
     },
     {
      "shop": "롯데홈쇼핑",
@@ -225,14 +205,24 @@
      "total": 84750,
      "ship_known": true,
      "card": "",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"lowest \", \"bridgePageLink \": \"https://www.enuri.com/move/"
+    },
+    {
+     "shop": "롯데백화점",
+     "price": 84750,
+     "ship_text": "무료배송",
+     "ship": 0,
+     "total": 84750,
+     "ship_known": true,
+     "card": "",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "GS SHOP",
-     "price": 87520,
+     "shop": "롯데ON",
+     "price": 84750,
      "ship_text": "무료배송",
      "ship": 0,
-     "total": 87520,
+     "total": 84750,
      "ship_known": true,
      "card": "",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
