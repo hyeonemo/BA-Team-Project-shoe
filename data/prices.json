@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-12",
+ "asof": "2026-12-13",
  "items": {
   "나이키 보메로": {
    "ok": true,
@@ -15,11 +15,11 @@
      "ship": 0,
      "total": 93810,
      "ship_known": true,
-     "card": "롯데카드",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"cardLowest \", \"cardInfo \":{ \"cardNameText \": \"롯데카드 \", \"ca"
+     "card": "삼성카드",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"cardLowest \", \"cardInfo \":{ \"cardNameText \": \"삼성카드 \", \"ca"
     },
     {
-     "shop": "롯데홈쇼핑",
+     "shop": "롯데ON",
      "price": 98750,
      "ship_text": "무료배송",
      "ship": 0,
@@ -39,7 +39,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
-     "shop": "롯데ON",
+     "shop": "롯데홈쇼핑",
      "price": 98750,
      "ship_text": "무료배송",
      "ship": 0,
@@ -115,8 +115,8 @@
      "ship": 0,
      "total": 125980,
      "ship_known": true,
-     "card": "KB카드",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"cardInfo \":{ \"cardNameText \": \"KB카드 \", \"cardPrice \":125980}, \"brid"
+     "card": "롯데카드",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"cardInfo \":{ \"cardNameText \": \"롯데카드 \", \"cardPrice \":125980}, \"brid"
     },
     {
      "shop": "현대Hmall",
@@ -124,26 +124,6 @@
      "ship_text": "무료배송",
      "ship": 0,
      "total": 132610,
-     "ship_known": true,
-     "card": "",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
-    },
-    {
-     "shop": "더현대닷컴",
-     "price": 149000,
-     "ship_text": "무료배송",
-     "ship": 0,
-     "total": 149000,
-     "ship_known": true,
-     "card": "",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
-    },
-    {
-     "shop": "신세계몰",
-     "price": 149000,
-     "ship_text": "무료배송",
-     "ship": 0,
-     "total": 149000,
      "ship_known": true,
      "card": "",
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
@@ -159,7 +139,27 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
     },
     {
+     "shop": "더현대닷컴",
+     "price": 149000,
+     "ship_text": "무료배송",
+     "ship": 0,
+     "total": 149000,
+     "ship_known": true,
+     "card": "",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
+    },
+    {
      "shop": "롯데홈쇼핑",
+     "price": 149000,
+     "ship_text": "무료배송",
+     "ship": 0,
+     "total": 149000,
+     "ship_known": true,
+     "card": "",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"bridgePageLink \": \"https://www.enuri.com/move/Redirect.jsp?cmd=mov"
+    },
+    {
+     "shop": "신세계몰",
      "price": 149000,
      "ship_text": "무료배송",
      "ship": 0,
@@ -204,11 +204,11 @@
      "ship": 0,
      "total": 80510,
      "ship_known": true,
-     "card": "롯데카드",
-     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"cardLowest \", \"cardInfo \":{ \"cardNameText \": \"롯데카드 \", \"ca"
+     "card": "삼성카드",
+     "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"cardLowest \", \"cardInfo \":{ \"cardNameText \": \"삼성카드 \", \"ca"
     },
     {
-     "shop": "롯데백화점",
+     "shop": "롯데ON",
      "price": 82680,
      "ship_text": "무료배송",
      "ship": 0,
@@ -218,7 +218,7 @@
      "after": ", \"quickDeliveryInfo \":{ \"isQuickDelivery \":false, \"quickDeliveryText \": \" \"}, \"reward \":[], \"type \": \"lowest \", \"bridgePageLink \": \"https://www.enuri.com/move/"
     },
     {
-     "shop": "롯데ON",
+     "shop": "롯데백화점",
      "price": 82680,
      "ship_text": "무료배송",
      "ship": 0,
