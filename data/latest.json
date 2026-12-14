@@ -1,20 +1,20 @@
 {
- "asof": "2026-12-12",
+ "asof": "2026-12-13",
  "threshold": 1.5,
- "market_common_z": -1.1,
+ "market_common_z": -1.08,
  "products": {
   "나이키 보메로": {
    "mode": "score",
-   "score": -0.595,
-   "ratio": -0.6,
+   "score": 0.098,
+   "ratio": 0.1,
    "status": "알림 없음",
    "contrib": {},
-   "own_z": -0.6,
+   "own_z": 0.1,
    "score_ratio": null,
-   "own_ratio": -0.6,
+   "own_ratio": 0.1,
    "trigger": null,
    "ing_ratio": null,
-   "cat_ratio": -1.93,
+   "cat_ratio": -2.21,
    "layers": {
     "cat": [
      "러닝화"
@@ -28,49 +28,49 @@
     "items": [
      {
       "name": "호카 본디",
-      "z": -1.94,
-      "pct": -32
+      "z": -1.79,
+      "pct": -30
      },
      {
       "name": "뉴발란스 1080",
-      "z": -0.26,
-      "pct": -12
+      "z": -0.1,
+      "pct": -10
      },
      {
       "name": "아식스 노바블라스트",
-      "z": -1.17,
-      "pct": -25
+      "z": -1.09,
+      "pct": -24
      }
     ],
-    "median_z": -1.17,
-    "our_z": -0.6,
+    "median_z": -1.09,
+    "our_z": 0.1,
     "hot": [],
     "verdict": "경쟁·우리 모두 큰 변화 없음"
    }
   },
   "나이키 에어포스": {
    "mode": "score",
-   "score": -0.517,
-   "ratio": -0.57,
+   "score": -0.471,
+   "ratio": -0.6,
    "status": "알림 없음",
    "contrib": {
     "운동화": {
-     "z_adj": -0.14,
+     "z_adj": -0.07,
      "weight": 0.46,
-     "part": -0.063
+     "part": -0.032
     },
     "스니커즈": {
-     "z_adj": -1.11,
+     "z_adj": -1.07,
      "weight": 0.41,
-     "part": -0.454
+     "part": -0.439
     }
    },
-   "own_z": -0.57,
-   "score_ratio": -0.81,
-   "own_ratio": -0.57,
+   "own_z": -0.6,
+   "score_ratio": -0.74,
+   "own_ratio": -0.6,
    "trigger": null,
    "ing_ratio": null,
-   "cat_ratio": -0.86,
+   "cat_ratio": -0.79,
    "layers": {
     "cat": [
      "운동화",
@@ -85,38 +85,38 @@
     "items": [
      {
       "name": "아디다스 삼바",
-      "z": -2.16,
-      "pct": -30
+      "z": -2.08,
+      "pct": -29
      },
      {
       "name": "뉴발란스 530",
-      "z": -1.47,
-      "pct": -20
+      "z": -1.36,
+      "pct": -19
      },
      {
       "name": "컨버스 척테일러",
-      "z": -4.47,
-      "pct": -51
+      "z": -4.02,
+      "pct": -49
      }
     ],
-    "median_z": -2.16,
-    "our_z": -0.57,
+    "median_z": -2.08,
+    "our_z": -0.6,
     "hot": [],
     "verdict": "경쟁·우리 모두 큰 변화 없음"
    }
   },
   "나이키 페가수스 트레일": {
    "mode": "score",
-   "score": -0.022,
-   "ratio": -0.02,
+   "score": 0.007,
+   "ratio": 0.01,
    "status": "알림 없음",
    "contrib": {},
-   "own_z": -0.02,
+   "own_z": 0.01,
    "score_ratio": null,
-   "own_ratio": -0.02,
+   "own_ratio": 0.01,
    "trigger": null,
    "ing_ratio": null,
-   "cat_ratio": -0.01,
+   "cat_ratio": 0.46,
    "layers": {
     "cat": [
      "트레일러닝화"
@@ -130,13 +130,13 @@
     "items": [
      {
       "name": "살로몬 XT-6",
-      "z": 1.13,
-      "pct": 15
+      "z": 0.97,
+      "pct": 12
      },
      {
       "name": "호카 마파테",
-      "z": 1.59,
-      "pct": 28
+      "z": 0.74,
+      "pct": 12
      },
      {
       "name": "살로몬 스피드크로스",
@@ -144,32 +144,30 @@
       "pct": null
      }
     ],
-    "median_z": 1.36,
-    "our_z": -0.02,
-    "hot": [
-     "호카 마파테"
-    ],
+    "median_z": 0.85,
+    "our_z": 0.01,
+    "hot": [],
     "verdict": "경쟁·우리 모두 큰 변화 없음"
    }
   },
   "나이키 에어리프트": {
    "mode": "score",
-   "score": -0.029,
-   "ratio": -0.22,
+   "score": -0.011,
+   "ratio": -0.17,
    "status": "알림 없음",
    "contrib": {
     "샌들": {
-     "z_adj": -0.07,
+     "z_adj": -0.03,
      "weight": 0.4,
-     "part": -0.029
+     "part": -0.011
     }
    },
-   "own_z": -1.47,
-   "score_ratio": -0.22,
-   "own_ratio": -1.47,
+   "own_z": -1.51,
+   "score_ratio": -0.17,
+   "own_ratio": -1.51,
    "trigger": null,
    "ing_ratio": null,
-   "cat_ratio": -0.22,
+   "cat_ratio": -0.17,
    "layers": {
     "cat": [
      "샌들"
@@ -183,30 +181,30 @@
     "items": [
      {
       "name": "아디다스 아딜렛",
-      "z": -0.41,
-      "pct": -13
+      "z": -0.51,
+      "pct": -15
      },
      {
       "name": "뉴발란스 슬리퍼",
-      "z": -2.3,
-      "pct": -47
+      "z": -2.21,
+      "pct": -46
      },
      {
       "name": "크록스 클래식",
-      "z": -0.93,
+      "z": -0.91,
       "pct": -23
      }
     ],
-    "median_z": -0.93,
-    "our_z": -1.47,
+    "median_z": -0.91,
+    "our_z": -1.51,
     "hot": [],
     "verdict": "경쟁·우리 모두 큰 변화 없음"
    }
   }
  },
  "reference": {
-  "나이키": -2.55,
-  "아디다스": -2.97,
-  "뉴발란스": -1.36
+  "나이키": -2.54,
+  "아디다스": -2.83,
+  "뉴발란스": -1.16
  }
 }
